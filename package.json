@@ -20,7 +20,7 @@
   "dependencies": {
     "@nuxt/image": "^0.7.1",
     "@pinia/nuxt": "^0.4.3",
-    "axios": "^1.1.2",
+    "axios": "^1.22.0",
     "firebase": "^8.2.9",
     "pinia-plugin-persistedstate": "^3.0.2",
     "vue": "^3.2.40",
